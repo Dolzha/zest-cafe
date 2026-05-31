@@ -1,25 +1,29 @@
-# ZEST — сайт кофейни
+# ☕ ZEST — Coffee Shop Landing
 
-Лендинг городской кофейни (Москва). Тёплый, «обжаренный» визуал, плавные анимации, адаптив под мобильные.
+A bold, energetic landing page for an urban coffee shop. Dark theme with vivid accents, an animated hero, smooth scroll interactions and full mobile responsiveness.
 
-🔗 **Живая версия:** https://zest-cafe-three.vercel.app
+**🔗 Live demo: [zest-cafe-three.vercel.app](https://zest-cafe-three.vercel.app)**
 
-## Стек
+![ZEST preview](preview.jpg)
 
-- **Vite** + **React** + **TypeScript**
+## Features
+
+- Animated hero with a rotating brand seal
+- Menu, About and Contacts sections
+- Table-booking call to action
+- Fully responsive, mobile-first layout
+
+## Tech stack
+
+- **Vite** · **React** · **TypeScript**
 - **Tailwind CSS 4**
-- **motion** (анимации)
+- **motion** (animations)
 - **react-router**
 - **shadcn/ui**
-- Шрифт Russo One (self-hosted)
 
-## Запуск локально
+## Getting started
 
 ```bash
 npm install
 npm run dev
 ```
-
-## О проекте
-
-Учебный портфолио-проект. Бренд вымышленный, создан для демонстрации навыков фронтенд-вёрстки и анимации.
